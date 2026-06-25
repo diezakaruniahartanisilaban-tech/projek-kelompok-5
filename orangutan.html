@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pencatatan Orang Utan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <img src="op.png" class="op">
+    <h1>Data Perilaku Orang Utan</h1>
+
+    <form id="formData">
+
+      <label>Nama Orang Utan</label>
+      <select id="nama" required>
+        <option value="">-- Pilih --</option>
+        <option value="Krismon">Krismon</option>
+        <option value="Dina">Dina</option>
+        <option value="Leuser">Leuser</option>
+        <option value="Dek Nok">Dek Nok</option>
+        <option value="Lewis">Lewis</option>
+        <option value="Aldian">Aldian</option>
+      </select>
+
+      <label>Sikap / Perilaku</label>
+      <input type="text" id="sikap" required>
+
+      <label>Catatan</label>
+      <textarea id="catatan" required></textarea>
+
+      <button type="submit">Simpan Data</button>
+
+    </form>
+
+    <div id="status"></div>
+
+    <div class="sheet-bar">
+      <a href="https://docs.google.com/spreadsheets/d/10iMc2FwovSpIO3U7obkiP464eDXl4CPZglzu49cnLrc/edit?usp=sharing">
+        📄 Lihat Data di Spreadsheet
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

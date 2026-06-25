@@ -1,0 +1,196 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)),
+    url("logo.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+
+
+.container{
+
+    width: 350px;
+
+    padding: 25px;
+
+    background: rgba(255,255,255,0.55);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+}
+
+
+/* judul */
+
+h1{
+
+    text-align: center;
+
+    color: #285c36;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* tulisan atas */
+
+.op{
+    width:120px;
+    display:block;
+    margin:-70px auto 10px auto;
+}
+
+label{
+
+    display:block;
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+    color:#245c2a;
+
+}
+
+
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:6px;
+
+    border-radius:12px;
+
+    border:1px solid #aaa;
+
+    background:rgba(255,255,255,0.9);
+
+    font-size:15px;
+
+}
+
+
+textarea{
+
+    height:90px;
+
+}
+
+
+
+button{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#1b5e20;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+}
+
+
+
+button:hover{
+
+    background:#2e7d32;
+
+}
+
+
+
+#status{
+
+    text-align:center;
+
+    margin-top:15px;
+
+}
+
+
+
+/* tombol spreadsheet */
+
+.sheet-bar{
+
+    margin-top:15px;
+
+}
+
+
+
+.sheet-bar a{
+
+    display:block;
+
+    text-align:center;
+
+    background:#1b5e20;
+
+    color:white;
+
+    padding:13px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+
+/* HP */
+
+@media(max-width:600px){
+
+    .container{
+
+        width:85%;
+
+    }
+
+
+    h1{
+
+        font-size:21px;
+
+    }
+
+}
